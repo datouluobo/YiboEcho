@@ -1,0 +1,8 @@
+# Build output (local stage folders live under bin/, e.g. bin/latest, bin/stage-*)
+bin/
+obj/
+*.user
+.vs/
+
+# Local tool state
+.alma-snapshots/
